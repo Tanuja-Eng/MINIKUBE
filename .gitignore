@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+data/
+logs/
+node_modules/
+minidocker/rootfs/
+.pytest_cache/
